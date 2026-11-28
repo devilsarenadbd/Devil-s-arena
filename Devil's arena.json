@@ -1,6 +1,6 @@
 {
 	"Name": "Devils arena",
-	"Version": 1794610485,
+	"Version": 1795891276,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -17,6 +17,7 @@
 				"52",
 				"300",
 				"258",
+				"324",
 				"9",
 				"11",
 				"16",
@@ -64,6 +65,7 @@
 				"69",
 				"70",
 				"269",
+				"74",
 				"295",
 				"77",
 				"79",
@@ -85,6 +87,7 @@
 				"99",
 				"102",
 				"103",
+				"325",
 				"275",
 				"105",
 				"106",
@@ -102,6 +105,7 @@
 				"119",
 				"120",
 				"122",
+				"326",
 				"124",
 				"126",
 				"304",
@@ -134,6 +138,7 @@
 				"162",
 				"276",
 				"244",
+				"321",
 				"166",
 				"167",
 				"168",
@@ -160,8 +165,10 @@
 				"187",
 				"188",
 				"215",
+				"322",
 				"194",
 				"256",
+				"323",
 				"317",
 				"195",
 				"198",
@@ -235,10 +242,6 @@
 				],
 				[
 					"150",
-					"220"
-				],
-				[
-					"150",
 					"170"
 				],
 				[
@@ -253,6 +256,10 @@
 				[
 					"210",
 					"250"
+				],
+				[
+					"170",
+					"220"
 				]
 			]
 		},
@@ -1154,14 +1161,15 @@
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
-				"8",
 				"279",
 				"44",
 				"50",
 				"67",
 				"92",
 				"109",
+				"121",
 				"124",
+				"128",
 				"36"
 			],
 			"SurvivorComboPerkBans": [],
@@ -1178,7 +1186,6 @@
 			"ItemWhitelist": [
 				0,
 				5,
-				7,
 				31
 			],
 			"AddonWhitelist": {
@@ -1194,11 +1201,7 @@
 					]
 				},
 				"Med-Kit": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Toolbox": {
 					"Addons": []
@@ -2476,8 +2479,7 @@
 			"ItemWhitelist": [
 				0,
 				5,
-				31,
-				7
+				31
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -2492,11 +2494,7 @@
 					]
 				},
 				"Med-Kit": {
-					"Addons": [
-						0,
-						1,
-						2
-					]
+					"Addons": []
 				},
 				"Toolbox": {
 					"Addons": []
@@ -3675,4 +3673,91 @@
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-		
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
+			"KillerNotes": "",
+			"IsDisabled": true,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		}
+	]
+}
