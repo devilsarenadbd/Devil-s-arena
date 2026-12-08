@@ -1,6 +1,6 @@
 {
 	"Name": "Devils arena",
-	"Version": 1795891276,
+	"Version": 1796768543,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -522,7 +522,8 @@
 			],
 			"KillerComboPerkBans": [],
 			"SurvivorIndvPerkBans": [
-				"38"
+				"38",
+				"36"
 			],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
@@ -804,7 +805,8 @@
 			"ItemWhitelist": [
 				0,
 				5,
-				31
+				31,
+				7
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
@@ -819,7 +821,11 @@
 					]
 				},
 				"Med-Kit": {
-					"Addons": []
+					"Addons": [
+						0,
+						1,
+						2
+					]
 				},
 				"Toolbox": {
 					"Addons": []
@@ -1227,7 +1233,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"54"
+				"8"
 			],
 			"BalanceTiers": [
 				0,
@@ -1267,7 +1273,8 @@
 				"109",
 				"112",
 				"115",
-				"128"
+				"128",
+				"36"
 			],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
@@ -3607,11 +3614,10 @@
 				845
 			],
 			"ItemWhitelist": [
-				4,
-				5,
 				7,
 				31,
-				0
+				0,
+				4
 			],
 			"AddonWhitelist": {
 				"Firecracker": {
